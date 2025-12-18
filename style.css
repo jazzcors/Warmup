@@ -1,0 +1,291 @@
+/* ===== General Styles ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #e3f2fd;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 0;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* ===== Profile Card ===== */
+.profile-card {
+    background: #ffffff;
+    border-radius: 20px;
+    height: 480px;
+    width: 400px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Cover and Profile Image */
+.cover-image {
+    position: absolute;
+    top: -10px;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    z-index: 1;
+}
+
+.profile-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 4px solid #2196f3;
+    background: #fff;
+    object-fit: cover;
+    position: absolute;
+    left: 50%;
+    top: 40px;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+/* Name and Role */
+.profile-name {
+    margin-top: 170px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #0d47a1;
+}
+
+.profile-role {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #1976d2;
+}
+
+/* ===== Social Icons ===== */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.social-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.social-item img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.social-item span {
+    font-size: 12px;
+    color: #0d47a1;
+}
+
+/* ===== Action Buttons ===== */
+.action-buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+    background-color: #2196f3;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #1976d2;
+}
+
+/* ===== Stats ===== */
+.profile-stats {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0 15px;
+    font-size: 14px;
+    color: #0d47a1;
+    position: relative;
+}
+
+.stat-item img {
+    width: 20px;
+    height: 20px;
+}
+
+.stat-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 25%;
+    height: 50%;
+    width: 1px;
+    background-color: #90caf9;
+}
+
+/* ===== Login Card ===== */
+.login-card-container {
+    background: #ffffff;
+    width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: center;
+}
+
+.login-card {
+    width: 90%;
+    padding: 25px;
+}
+
+/* Login Title */
+.login-card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0d47a1;
+}
+
+/* Labels & Inputs */
+.login-card label {
+    display: block;
+    font-size: 14px;
+    color: #0d47a1;
+    margin-bottom: 5px;
+}
+
+.login-card input {
+    width: 95%;
+    padding: 14px 12px;
+    margin-bottom: 15px;
+    border: 1px solid #90caf9;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* ===== Login Button ===== */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: #2196f3;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background: #1976d2;
+}
+
+/* ===== Social Login Section ===== */
+.social-login {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.social-login p {
+    position: relative;
+    margin: 18px 0 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1565c0;
+}
+
+/* Divider line */
+.social-login p::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    width: 100%;
+    height: 2px;
+    background-color: #2196f3;
+    border-radius: 2px;
+    transform: translateX(-50%);
+}
+
+/* Social Buttons */
+.social-login button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    margin: 6px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Base icon size */
+.social-login button img {
+    width: 18px;
+    height: 18px;
+}
+
+/* Google Button */
+.google-btn {
+    background: #ffffff;
+    color: #444;
+    border: 1px solid #90caf9;
+}
+
+.google-btn img.google-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.google-btn:hover {
+    background: #e3f2fd;
+}
+
+/* Facebook Button */
+.facebook-btn {
+    background: #1877f2;
+    color: #ffffff;
+}
+
+.facebook-btn img.fb-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.facebook-btn:hover {
+    background: #1565c0;
+}
+
+/* ===== Forgot Password ===== */
+.forgot-password {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #2196f3;
+    cursor: pointer;
+}
